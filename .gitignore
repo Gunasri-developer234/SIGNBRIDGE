@@ -1,0 +1,47 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Large datasets
+datasets/raw/
+datasets/processed/
+
+# Video recordings and uploaded videos
+*.mp4
+*.mov
+*.avi
+_uploaded_video.*
+
+# Trained model weights
+*.pth
+*.pt
+*.h5
+*.keras
+
+# Experimental outputs
+experiments/output/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Research results - review before publishing
+results/
+# Private dataset annotations and manifests
+datasets/annotations/
+# Local model checkpoint references
+models/saved_models/amrita_isolated_latest.json
+# Dataset-derived sentence mappings - licensing review pending
+models/saved_models/english_label_mapping.json
+models/saved_models/feature_ablation/english_label_mapping.json

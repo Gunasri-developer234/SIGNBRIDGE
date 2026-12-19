@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==18.1.0
+opencv-contrib-python==4.11.0.86
+matplotlib
+scikit-learn
+mediapipe==0.10.21
+protobuf==4.25.9
+jupyter
+streamlit==1.41.1
+torch
